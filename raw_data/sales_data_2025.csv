@@ -1,0 +1,664 @@
+Order ID,Order Date,Customer Name,Region,Product Category,Revenue,Quantity,Status
+ORD-02294,10-01-2025,Geeta Pandey,East,Office Supplies,8459.09,16,Active
+ORD-02564,30-05-2025,"Naik, Varun",South,Office Supplies,0.0,25,Cancelled
+ORD-02348,04-01-2025,"Sharma, Ananya",West,Furniture,0.0,7,Cancelled
+ORD-02385,11-04-2025,  Varun  Naik ,West,Furniture,36798.33,10,Active
+ORD-02523,29-09-2025,Neha Tiwari,South,Electronics,80168.66,11,Active
+ORD-02049,29-04-2025,Priya Patel,West,Furniture,43565.21,16,Pending
+ORD-02462,31-08-2025,Divya Kaur,South,Electronics,13336.33,3,Active
+ORD-02594,27-11-2025,Yash Agarwal,South,Electronics,62000.32,17,Pending
+ORD-02371,06-07-2025,Geeta Pandey,South,Electronics,76754.08,11,ACTIVE
+ORD-02586,08-01-2025,Tara Saxena,East,Electronics,14697.25,2,Active
+ORD-02295,29-08-2025,Rohan Mehta,North,Electronics,-167350.87,25,Returned
+ORD-02046,10-03-2025,Yash Agarwal,South,Electronics,10741.79,2,Active
+ORD-02176,02-11-2025,  Ananya  Sharma ,East,Office Supplies,1018.65,17,Active
+ORD-02297,24-03-2025,Vikram Singh,West,Furniture,20135.98,15,Active
+ORD-02245,16-04-2025,Rohan Mehta,East,Electronics,101163.58,22,Active
+ORD-02587,24-12-2025,"Agarwal, Yash",East,Office Supplies,3804.83,16,Active
+ORD-02322,29-07-2025,Divya Kaur,West,Office Supplies,10913.9,25,Active
+ORD-02473,30-06-2025,Deepa Pillai,North,Electronics,0.0,22,Cancelled
+ORD-02124,01-09-2025,ARJUN REDDY,West,Furniture,92989.64,21,Active
+ORD-02357,11-11-2025,"Krishnan, Meena",East,Office Supplies,11251.64,23,active
+ORD-02236,12-12-2025,Nikhil Desai,West,Electronics,0.0,12,cancelled
+ORD-02574,21-02-2025,Padma Subramaniam,East,Electronics,12994.54,5,Active
+ORD-02320,28-10-2025,"Dubey, Bhavna",East,Electronics,84336.85,13,Active
+ORD-02607,23-01-2025,VIKRAM SINGH,North,Electronics,62825.81,11,Active
+ORD-02407,25-08-2025,divya kaur,North,Office Supplies,2738.13,7,active
+ORD-02635,08-12-2025,"Singh, Vikram",West,Electronics,137655.65,,Active
+ORD-02420,31-10-2025,"Patel, Priya",South,Furniture,27364.63,9,Active
+ORD-02565,23-07-2025,Suresh Rao,South,Electronics,16034.21,4,Active
+ORD-02507,21-07-2025,Neha Tiwari,South,Office Supplies,3970.22,22,Active
+ORD-02145,05-05-2025,Amit Kumar,South,Furniture,45556.22,24,Active
+ORD-02107,14-03-2025,Deepa Pillai,North,Office Supplies,59.43,1,Active
+ORD-02328,09-03-2025,deepa pillai,East,Office Supplies,5748.39,23,Active
+ORD-02367,04-07-2025,Priya Patel,South,Furniture,41646.41,8,Active
+ORD-02178,06-01-2025,yash agarwal,North,Furniture,34459.39,17,Active
+ORD-02418,14-03-2025,vikram singh,South,Electronics,38807.24,6,Active
+ORD-02331,28-04-2025,Manish Srivastava,North,Electronics,27658.61,7,Active
+ORD-02106,30-04-2025,Kiran Nambiar,South,Furniture,44367.18,10,active
+ORD-02609,28-09-2025,rahul verma,South,Electronics,57738.44,18,Active
+ORD-02104,22-04-2025,Priya Patel,South,Electronics,30514.55,17,Active
+ORD-02113,26-05-2025,Bhavna Dubey,West,Office Supplies,3251.05,23,Returned
+ORD-02578,15-01-2025,"Iyer, Pooja",East,Office Supplies,7849.48,22,ACTIVE
+ORD-02390,28-04-2025,vivek chopra,South,Electronics,18703.89,3,Active
+ORD-02011,04-04-2025,meena krishnan,East,Electronics,2738.65,1,Active
+ORD-02493,19-09-2025,Pooja Iyer,West,Electronics,77031.61,23,Active
+ORD-02494,16-11-2025,Nidhi Bhatt,South,Office Supplies,10988.4,24,Active
+ORD-02388,03-09-2025,TARUN MUKERJEE,North,Office Supplies,636.01,11,Active
+ORD-02189,15-02-2025,Gaurav Mishra,East,Office Supplies,0.0,11,Cancelled
+ORD-02649,13-07-2025,Vikram Singh,East,Furniture,0.0,22,Cancelled
+ORD-02032,02-10-2025,  Geeta  Pandey ,South,Office Supplies,5212.08,19,Active
+ORD-02444,17-12-2025,sneha gupta,West,Electronics,44341.53,11,Active
+ORD-02059,18-08-2025,Yash Agarwal,North,Electronics,11847.02,4,Pending
+ORD-02081,01-10-2025,Vikram Singh,East,Electronics,24521.99,6,Pending
+ORD-02398,05-12-2025,Divya Kaur,NORTH,Office Supplies,3842.49,14,Active
+ORD-02108,01-10-2025,"Choudhury, Rajesh",West,Office Supplies,1519.87,3,Active
+ORD-02517,18-09-2025,"Sharma, Ananya",East,Office Supplies,3874.58,10,Active
+ORD-02160,02-06-2025,Rahul Verma,East,Furniture,60479.49,15,Active
+ORD-02527,27-06-2025,lakshmi venkat,East,Furniture,0.0,7,Cancelled
+ORD-02125,11-11-2025,vikram singh,North,Furniture,4620.31,2,Active
+ORD-02202,05-07-2025,Priya Patel,North,Electronics,126440.42,18,Active
+ORD-02534,16-07-2025,AMIT KUMAR,West,Office Supplies,4412.14,14,Active
+ORD-02323,05-07-2025,Deepa Pillai,East,Office Supplies,3751.14,13,ACTIVE
+ORD-02392,30-09-2025,"Naik, Varun",East,Electronics,4188.3,2,Active
+ORD-02082,10-01-2025,Geeta Pandey,North,Office Supplies,4224.67,12,Active
+ORD-02402,12-11-2025,GAURAV MISHRA,West,Electronics,41343.68,6,active
+ORD-02479,03-11-2025,Geeta Pandey,East,Office Supplies,8618.25,18,Pending
+ORD-02285,08-05-2025,AMIT KUMAR,North,Office Supplies,6194.97,14,Active
+ORD-02313,25-03-2025,"Gupta, Sneha",West,Furniture,1253.93,1,Pending
+ORD-02343,29-08-2025,Vivek Chopra,West,Office Supplies,4998.75,16,Active
+ORD-02453,09-07-2025,Sanjay Joshi,North,Electronics,13027.96,5,Active
+ORD-02400,01-03-2025,Yash Agarwal,South,Electronics,194361.09,24,Active
+ORD-02038,21-12-2025,Tara Saxena,East,Electronics,42230.99,15,Active
+ORD-02372,19-01-2025,Gaurav Mishra,South,Electronics,33896.88,5,Active
+ORD-02543,04-04-2025,  Kavya  Nair ,South,Office Supplies,6705.56,21,Pending
+ORD-02207,08-01-2025,  Deepa  Pillai ,South,Furniture,13256.61,3,Active
+ORD-02210,28-02-2025,Kavya Nair,North,Electronics,134560.83,20,Active
+ORD-02098,16-11-2025,Manish Srivastava,South,Office Supplies,683.97,6,Active
+ORD-02396,12-08-2025,Padma Subramaniam,West,Furniture,41563.39,9,Active
+ORD-02092,10-05-2025,Bhavna Dubey,West,Electronics,75604.34,20,Active
+ORD-02217,10-03-2025,kiran nambiar,South,Office Supplies,4274.67,12,Active
+ORD-02629,14-12-2025,meena krishnan,South,Office Supplies,4775.7,15,Active
+ORD-02631,13-10-2025,"Iyer, Pooja",South,Electronics,39553.42,12,Active
+ORD-02102,04-01-2025,Rajesh Choudhury,West,Furniture,60680.11,14,Active
+ORD-02112,28-01-2025,"Venkat, Lakshmi",West,Electronics,0.0,16,Cancelled
+ORD-02103,22-12-2025,neha tiwari,West,Office Supplies,3367.48,9,Active
+ORD-02465,24-04-2025,Suresh Rao,East,Electronics,13263.44,2,Active
+ORD-02401,14-04-2025,"Nair, Kavya",East,Office Supplies,2258.38,5,ACTIVE
+ORD-02252,10-01-2025,Sanjay Joshi,East,Electronics,27622.32,5,Active
+ORD-02054,25-06-2025,kiran nambiar,South,Electronics,64252.99,9,Active
+ORD-02195,06-01-2025,AMIT KUMAR,North,Office Supplies,-3987.98,10,Returned
+ORD-02271,13-12-2025,Vikram Singh,East,Office Supplies,1069.03,3,Active
+ORD-02557,03-10-2025,Rohan Mehta,North,Furniture,4126.78,3,Active
+ORD-02383,27-11-2025,riya malhotra,East,Electronics,85252.89,19,Active
+ORD-02461,18-11-2025,  Suresh  Rao ,West,Electronics,97796.11,17,Active
+ORD-02615,22-04-2025,Tara Saxena,West,Office Supplies,734.58,3,Active
+ORD-02096,10-06-2025,Amit Kumar,West,Office Supplies,1173.59,24,Active
+ORD-02628,27-02-2025,Asha Kulkarni,West,Electronics,0.0,11,Cancelled
+ORD-02334,08-04-2025,VARUN NAIK,North,Electronics,20021.82,6,Active
+ORD-02536,02-01-2025,Lakshmi Venkat,North,Office Supplies,1692.8,8,Active
+ORD-02307,17-07-2025,Vivek Chopra,North,Office Supplies,3498.66,17,Active
+ORD-02133,01-03-2025,Tara Saxena,North,Furniture,29417.08,9,Active
+ORD-02231,23-08-2025,pooja iyer,West,Electronics,-123754.4,19,Returned
+ORD-02519,20-12-2025,sarita bansal,East,Office Supplies,1540.1,7,Active
+ORD-02215,07-04-2025,"Saxena, Tara",South,Electronics,163082.95,,Active
+ORD-02468,22-09-2025,Nikhil Desai,East,Furniture,117552.41,23,Active
+ORD-02047,02-03-2025,Manish Srivastava,West,Office Supplies,-2716.5,18,Returned
+ORD-02170,29-07-2025,Gaurav Mishra,EAST,Office Supplies,1711.49,16,Active
+ORD-02639,24-04-2025,Gaurav Mishra,South,Electronics,64499.47,11,Active
+ORD-02416,02-05-2025,YASH AGARWAL,South,Furniture,25554.2,8,Active
+ORD-02638,03-09-2025,Tara Saxena,North,Office Supplies,1195.14,3,Active
+ORD-02341,25-08-2025,"Mukerjee, Tarun",East,Furniture,93718.22,21,Active
+ORD-02015,13-02-2025,Deepa Pillai,South,Electronics,0.0,24,Cancelled
+ORD-02248,24-07-2025,Geeta Pandey,South,Furniture,49914.71,20,Active
+ORD-02109,21-11-2025,Smita Patil,North,Electronics,137640.61,25,Active
+ORD-02524,17 May 2025,Vivek Chopra,West,Electronics,7295.52,1,Active
+ORD-02304,26-06-2025,Amit Kumar,North,Office Supplies,891.99,7,Active
+ORD-02062,27 Nov 2025,  Amit  Kumar ,West,Office Supplies,2074.5,8,Active
+ORD-02156,11-05-2025,  Divya  Kaur ,North ,Office Supplies,1403.13,11,Active
+ORD-02128,31-05-2025,ananya sharma,South,Office Supplies,2235.08,21,Active
+ORD-02247,04-02-2025,Aakash Bhat,North,Office Supplies,5112.65,11,Active
+ORD-02186,01-09-2025,Lakshmi Venkat,NORTH,Electronics,143663.84,21,Active
+ORD-02464,02-01-2025,Priya Patel,South,Electronics,124040.58,18,Active
+ORD-02553,11-01-2025,Priya Patel,North,Furniture,62850.67,14,Active
+ORD-02074,07-08-2025,Tarun Mukerjee,West,Office Supplies,461.52,3,Active
+ORD-02625,12-04-2025,Neha Tiwari,West,Electronics,5632.27,1,Active
+ORD-02205,01-09-2025,Padma Subramaniam,East,Furniture,40116.0,8,Pending
+ORD-02332,02-02-2025,"Pillai, Deepa",West,Office Supplies,3678.61,9,Active
+ORD-02068,05-03-2025,"Subramaniam, Padma",West,Furniture,0.0,25,Cancelled
+ORD-02340,07-01-2025,smita patil,North,Electronics,128160.32,24,active
+ORD-02143,27-07-2025,Riya Malhotra,South,Furniture,4189.45,1,Pending
+ORD-02137,18-04-2025,  Manish  Srivastava ,East,Electronics,0.0,11,Cancelled
+ORD-02265,12-09-2025,Nikhil Desai,South,Office Supplies,596.07,3,Pending
+ORD-02382,04-07-2025,nidhi bhatt,South,Furniture,65393.34,16,Active
+ORD-02238,25-06-2025,Sunita Menon,North,Office Supplies,0.0,16,Cancelled
+ORD-02451,16-07-2025,Kavya Nair,West,Furniture,34274.64,23,Active
+ORD-02583,02-03-2025,Suresh Rao,South,Office Supplies,1413.03,15,Active
+ORD-02117,27-12-2025,Varun Naik,East,Office Supplies,2104.14,,Active
+ORD-02132,27-03-2025,rahul verma,East,Office Supplies,8372.76,23,Active
+ORD-02577,10-05-2025,Dev Mathur,East,Electronics,4450.04,1,Active
+ORD-02028,04-03-2025,Deepa Pillai,East,Furniture,17039.76,11,Active
+ORD-02324,05-05-2025,ARJUN REDDY,North,Office Supplies,0.0,18,Cancelled
+ORD-02044,27-09-2025,Yash Agarwal,South,Electronics,0.0,24,Cancelled
+ORD-02131,06-02-2025,NIDHI BHATT,South,Office Supplies,0.0,9,Cancelled
+ORD-02031,28-04-2025,Nikhil Desai,South,Office Supplies,-297.58,4,Returned
+ORD-02146,11-05-2025,amit kumar,North,Office Supplies,708.63,2,Active
+ORD-02230,03-04-2025,Amit Kumar,East,Office Supplies,0.0,7,Cancelled
+ORD-02212,01-01-2025,Bhavna Dubey,North,Electronics,159351.22,25,Active
+ORD-02193,08-02-2025,harsh shah,East,Office Supplies,2189.75,17,Active
+ORD-02335,14-04-2025,Divya Kaur,North,Furniture,0.0,23,Cancelled
+ORD-02187,24-05-2025,sanjay joshi,East,Office Supplies,1982.88,20,Active
+ORD-02560,03-02-2025,Bhavna Dubey,North,Electronics,72939.23,12,Active
+ORD-02122,05 Aug 2025,"Kumar, Amit",South,Furniture,3789.44,1,Active
+ORD-02570,07-05-2025,varun naik,West,Office Supplies,272.04,2,Active
+ORD-02159,25 Jan 2025,varun naik,North,Electronics,110073.86,17,Pending
+ORD-02029,12-03-2025,Smita Patil,South,Office Supplies,-3001.11,8,Returned
+ORD-02130,05-06-2025,Gaurav Mishra,South,Office Supplies,160.23,2,Active
+ORD-02489,13-11-2025,smita patil,South,Office Supplies,1283.93,15,Active
+ORD-02138,26-06-2025,Rajesh Choudhury,East,Office Supplies,5458.88,21,Active
+ORD-02171,17-08-2025,Ajay Rastogi,East,Office Supplies,0.0,3,Cancelled
+ORD-02558,14-03-2025,Deepa Pillai,EAST,Furniture,59348.65,21,Active
+ORD-02538,29-05-2025,  Priya  Patel ,SOUTH,Office Supplies,115.64,1,Active
+ORD-02052,12-08-2025,Sanjay Joshi,North,Furniture,33357.5,7,Active
+ORD-02041,11-09-2025,SARITA BANSAL,West,Electronics,0.0,24,Cancelled
+ORD-02510,14-07-2025,  Nikhil  Desai ,East,Office Supplies,3202.47,11,Active
+ORD-02363,18-05-2025,Deepa Pillai,South,Office Supplies,2457.26,5,Active
+ORD-02640,30-04-2025,Amit Kumar,East,Electronics,0.0,11,Cancelled
+ORD-02017,15-09-2025,Vivek Chopra,South,Electronics,48210.35,8,Active
+ORD-02009,08-03-2025,  Ananya  Sharma ,West,Office Supplies,3279.55,13,Active
+ORD-02355,22-06-2025,"Shah, Harsh",North,Furniture,32873.95,18,Active
+ORD-02405,07-06-2025,  Vikram  Singh ,South,Electronics,79784.93,21,Active
+ORD-02346,30-12-2025,Gaurav Mishra,North,Electronics,31843.26,5,Active
+ORD-02273,05-12-2025,Ananya Sharma,North,Furniture,117535.13,21,Active
+ORD-02515,03-12-2025,Amit Kumar,South,Furniture,28993.69,20,Active
+ORD-02463,14-06-2025,Rahul Verma,East,Electronics,45952.97,8,Active
+ORD-02305,18-06-2025,vikram singh,North,Office Supplies,0.0,25,Cancelled
+ORD-02325,21-07-2025,PADMA SUBRAMANIAM,East,Office Supplies,10770.2,24,Active
+ORD-02358,26-11-2025,Divya Kaur,East,Office Supplies,1873.28,5,Active
+ORD-02530,18-04-2025,Ajay Rastogi,West,Furniture,22368.22,11,Active
+ORD-02412,23 Nov 2025,kavya nair,South,Office Supplies,1842.46,14,Active
+ORD-02572,20-11-2025,Nidhi Bhatt,East,Electronics,53216.88,20,Active
+ORD-02216,28-03-2025,pooja iyer,West,Furniture,24879.47,14,Active
+ORD-02080,10-07-2025,Sanjay Joshi,West,Electronics,20524.55,10,Active
+ORD-02403,11-05-2025,Nidhi Bhatt,East,Office Supplies,0.0,2,Cancelled
+ORD-02361,17-04-2025,Suresh Rao,North,Office Supplies,0.0,22,Cancelled
+ORD-02087,15-10-2025,Harsh Shah,West,Office Supplies,1306.07,22,Active
+ORD-02292,07-12-2025,Yash Agarwal,East,Office Supplies,6588.35,13,Active
+ORD-02050,19-06-2025,Nidhi Bhatt,North,Electronics,-96055.97,25,Returned
+ORD-02359,14-03-2025,Nikhil Desai,East,Furniture,88774.77,24,Active
+ORD-02432,17-03-2025,Deepa Pillai,South,Office Supplies,5330.21,18,active
+ORD-02135,13-12-2025,Sneha Gupta,North,Electronics,88260.82,21,Active
+ORD-02158,23-03-2025,  Aakash  Bhat ,East,Furniture,40276.72,8,Active
+ORD-02632,12-08-2025,yash agarwal,North,Furniture,10494.86,5,Pending
+ORD-02058,09-06-2025,  Sarita  Bansal ,West,Office Supplies,98.47,1,Active
+ORD-02249,22-10-2025,  Bhavna  Dubey ,North,Electronics,8692.23,5,Active
+ORD-02211,21-01-2025,Lakshmi Venkat,West,Furniture,0.0,21,Cancelled
+ORD-02360,29-07-2025,Vivek Chopra,West,Office Supplies,1640.68,6,Active
+ORD-02272,02-09-2025,Asha Kulkarni,South,Furniture,8545.58,5,Active
+ORD-02356,23-09-2025,asha kulkarni,North,Office Supplies,1595.79,21,Active
+ORD-02056,16-02-2025,Manish Srivastava,West,Electronics,41768.17,12,Returned
+ORD-02499,24-03-2025,Lakshmi Venkat,north,Furniture,39622.23,18,Active
+ORD-02622,12-05-2025,sarita bansal,east,Office Supplies,1110.63,25,Pending
+ORD-02419,05-06-2025,RAHUL VERMA,East,Electronics,60556.69,21,Active
+ORD-02234,14 Apr 2025,Nikhil Desai,East,Furniture,108404.51,24,Active
+ORD-02469,16-12-2025,"Chopra, Vivek",North,Electronics,113516.63,15,Active
+ORD-02270,28-11-2025,manish srivastava,West,Office Supplies,3581.71,17,Active
+ORD-02255,16-11-2025,  Asha  Kulkarni ,East,Electronics,9760.34,2,Active
+ORD-02233,13-11-2025,geeta pandey,South,Electronics,15071.19,8,Active
+ORD-02127,21-11-2025,Harsh Shah,East,Electronics,105330.12,21,Pending
+ORD-02026,22-01-2025,Manish Srivastava,East,Office Supplies,-4015.55,17,Returned
+ORD-02374,22-08-2025,Gaurav Mishra,North,Electronics,93703.08,25,Active
+ORD-02181,09-03-2025,Priya Patel,East,Office Supplies,4347.96,14,Active
+ORD-02175,12-03-2025,priya patel,West,Furniture,35665.47,8,Active
+ORD-02366,26-02-2025,Varun Naik,South,Furniture,75265.85,23,Active
+ORD-02060,21-01-2025,ananya sharma,East,Electronics,17849.66,5,Active
+ORD-02554,10-07-2025,RAHUL VERMA,North,Furniture,117284.63,22,Active
+ORD-02154,07-05-2025,sarita bansal,North,Electronics,60682.29,16,Active
+ORD-02516,22-10-2025,Deepa Pillai,North,Furniture,30741.83,10,Active
+ORD-02198,01 Jul 2025,  Vivek  Chopra ,East,Electronics,-6339.84,2,Returned
+ORD-02398,05-12-2025,Divya Kaur,NORTH,Office Supplies,3842.49,14,Active
+ORD-02162,13-03-2025,Riya Malhotra,North,Office Supplies,1959.35,4,Active
+ORD-02646,24-03-2025,Tarun Mukerjee,West ,Furniture,0.0,1,Cancelled
+ORD-02513,17-09-2025,geeta pandey,north,Office Supplies,0.0,1,Cancelled
+ORD-02352,09-08-2025,Bhavna Dubey,South,Office Supplies,278.17,2,Active
+ORD-02443,02-08-2025,Nikhil Desai,West,Office Supplies,4404.14,11,Active
+ORD-02571,29-04-2025,"Kulkarni, Asha",East,Furniture,35344.42,16,Active
+ORD-02115,19-11-2025,rahul verma,North,Electronics,39805.44,15,Active
+ORD-02318,28-07-2025,Lakshmi Venkat,East,Office Supplies,7869.8,22,Pending
+ORD-02600,29-06-2025,Neha Tiwari,South,Furniture,71695.74,21,Active
+ORD-02240,23-01-2025,Vivek Chopra,East,Electronics,73710.06,12,Active
+ORD-02645,10-10-2025,  Tarun  Mukerjee ,North,Furniture,4362.41,1,Active
+ORD-02225,14-08-2025,  Harsh  Shah ,West,Furniture,0.0,7,Cancelled
+ORD-02487,20-10-2025,ajay rastogi,East,Office Supplies,6116.78,22,Active
+ORD-02531,08-02-2025,Suresh Rao,North,Electronics,1904.16,1,Active
+ORD-02350,08-06-2025,"Agarwal, Yash",south,Office Supplies,1449.37,5,active
+ORD-02455,29-10-2025,"Menon, Sunita",North,Furniture,32397.44,11,Pending
+ORD-02055,08-02-2025,Asha Kulkarni,West,Electronics,83398.46,16,Active
+ORD-02502,11-05-2025,Harsh Shah,West,Electronics,9636.82,3,Active
+ORD-02169,14-04-2025,Amit Kumar,North,Electronics,144557.48,23,Active
+ORD-02410,05-07-2025,Sarita Bansal,west,Furniture,-84060.11,22,Returned
+ORD-02391,06-12-2025,Pooja Iyer,North,Furniture,24910.74,14,Active
+ORD-02244,09-10-2025,Vikram Singh,West,Office Supplies,704.68,11,Active
+ORD-02483,28-02-2025,Rahul Verma,North,Electronics,29606.08,14,Active
+ORD-02025,18-03-2025,Tara Saxena,West,Electronics,83510.44,16,Active
+ORD-02447,21-11-2025,Suresh Rao,East,Electronics,128336.05,22,Active
+ORD-02548,03-08-2025,priya patel,South,Electronics,60072.76,24,Active
+ORD-02559,30-04-2025,NIDHI BHATT,East,Electronics,47242.7,15,Active
+ORD-02019,06-07-2025,  Geeta  Pandey ,North,Electronics,12045.96,4,Active
+ORD-02620,12-01-2025,Harsh Shah,South,Furniture,10696.81,3,Active
+ORD-02339,09-05-2025,Ananya Sharma,West,Office Supplies,3030.53,7,Pending
+ORD-02379,13-10-2025,nikhil desai,East,Electronics,15682.88,3,Active
+ORD-02088,08-05-2025,MEENA KRISHNAN,North,Furniture,62489.45,22,Active
+ORD-02284,06-04-2025,Ajay Rastogi,East,Office Supplies,2436.32,9,Active
+ORD-02166,19-02-2025,Pooja Iyer,East,Furniture,62858.98,14,Active
+ORD-02448,06-01-2025,varun naik,South,Electronics,9304.43,3,Active
+ORD-02529,28-08-2025,Tarun Mukerjee,North,Office Supplies,5726.76,11,Active
+ORD-02626,02 Jan 2025,Deepa Pillai,South,Office Supplies,6552.63,23,Active
+ORD-02453,09-07-2025,Sanjay Joshi,North,Electronics,13027.96,5,Active
+ORD-02394,25-09-2025,Tara Saxena,East,Office Supplies,817.86,2,Active
+ORD-02219,26-02-2025,"Agarwal, Yash",East,Office Supplies,7230.9,15,Active
+ORD-02267,30-07-2025,  Harsh  Shah ,West,Office Supplies,9332.37,24,Active
+ORD-02637,30 Sep 2025,  Harsh  Shah ,North,Furniture,26373.23,10,Active
+ORD-02194,26-09-2025,rajesh choudhury,North,Electronics,57472.4,17,Active
+ORD-02648,16-04-2025,sunita menon,north,Office Supplies,7112.89,,Active
+ORD-02067,17-01-2025,"Shah, Harsh",South,Electronics,97632.13,24,Active
+ORD-02514,06-11-2025,Sneha Gupta,South,Furniture,13929.15,5,Active
+ORD-02072,09-08-2025,  Bhavna  Dubey ,East,Office Supplies,0.0,5,Cancelled
+ORD-02347,16-01-2025,Yash Agarwal,North,Furniture,10425.52,3,Active
+ORD-02602,12-06-2025,pooja iyer,East,Office Supplies,360.8,1,Active
+ORD-02547,23-07-2025,Priya Patel,West,Electronics,43391.28,8,Active
+ORD-02016,06-10-2025,Vivek Chopra,East,Office Supplies,0.0,25,Cancelled
+ORD-02454,26-08-2025,  Geeta  Pandey ,North,Furniture,4044.31,1,Active
+ORD-02345,04 May 2025,SNEHA GUPTA,West,Office Supplies,3068.37,8,Active
+ORD-02533,14-01-2025,Suresh Rao,West,Electronics,15494.62,2,Active
+ORD-02411,21-09-2025,Ananya Sharma,North,Office Supplies,1114.52,12,Active
+ORD-02136,06-09-2025,sarita bansal,East,Office Supplies,278.29,5,Active
+ORD-02177,16-10-2025,ananya sharma,South,Office Supplies,5294.26,11,Active
+ORD-02182,30-12-2025,"Patel, Priya",North,Furniture,0.0,18,Cancelled
+ORD-02228,19-06-2025,  Aakash  Bhat ,South,Office Supplies,3151.51,10,Active
+ORD-02617,21-10-2025,asha kulkarni,West,Office Supplies,0.0,23,Cancelled
+ORD-02105,03 May 2025,Aakash Bhat,West,Furniture,0.0,21,Cancelled
+ORD-02269,18-01-2025,Gaurav Mishra,West,Office Supplies,487.32,2,Active
+ORD-02289,12-12-2025,Yash Agarwal,South,Office Supplies,0.0,24,Cancelled
+ORD-02337,23-01-2025,DEEPA PILLAI,West,Office Supplies,0.0,23,Cancelled
+ORD-02242,28-09-2025,Sneha Gupta,North,Furniture,24062.76,5,Active
+ORD-02316,18 Aug 2025,Manish Srivastava,North,Electronics,132447.85,17,Active
+ORD-02204,07-03-2025,Suresh Rao,East,Furniture,75871.22,15,Active
+ORD-02590,10-11-2025,"Shah, Harsh",North,Office Supplies,2427.19,,Pending
+ORD-02084,28-06-2025,Riya Malhotra,South,Electronics,44284.54,17,Active
+ORD-02119,18-07-2025,Nidhi Bhatt,East,Furniture,3157.84,1,Active
+ORD-02097,01-12-2025,Tarun Mukerjee,East,Electronics,3515.86,2,Active
+ORD-02167,13-03-2025,Asha Kulkarni,West,Furniture,41341.74,17,Active
+ORD-02351,09-11-2025,  Tarun  Mukerjee ,North,Furniture,0.0,7,Cancelled
+ORD-02190,12-05-2025,Priya Patel,West,Furniture,41360.55,16,Active
+ORD-02599,21-02-2025,geeta pandey,East,Office Supplies,7491.83,20,Active
+ORD-02549,15-02-2025,Kiran Nambiar,West,Office Supplies,1001.02,15,Active
+ORD-02093,12-04-2025,Sarita Bansal,West,Electronics,33144.07,6,Active
+ORD-02262,30-06-2025,Tara Saxena,West,Electronics,27709.34,6,Active
+ORD-02139,11-10-2025,AJAY RASTOGI,North,Office Supplies,5723.63,18,Active
+ORD-02277,13-08-2025,Rahul Verma,East,Electronics,93657.64,21,Active
+ORD-02057,01-02-2025,Rahul Verma,South,Furniture,91790.04,19,Active
+ORD-02550,08-04-2025,"Pandey, Geeta",East,Office Supplies,8246.89,16,Pending
+ORD-02089,23-08-2025,Rajesh Choudhury,East,Office Supplies,3438.4,16,Active
+ORD-02488,24-02-2025,Sarita Bansal,South,Electronics,44056.98,20,Pending
+ORD-02387,31-12-2025,Neha Tiwari,South,Office Supplies,334.52,8,Returned
+ORD-02281,05-01-2025,  Vivek  Chopra ,East,Office Supplies,-3316.59,24,Returned
+ORD-02140,06-10-2025,Asha Kulkarni,North,Office Supplies,2287.29,20,Active
+ORD-02330,17-08-2025,Smita Patil,North,Furniture,0.0,20,Cancelled
+ORD-02288,11-08-2025,Kiran Nambiar,West,Office Supplies,262.27,4,Active
+ORD-02581,23-09-2025,DEV MATHUR,North,Electronics,2239.19,1,ACTIVE
+ORD-02327,21-05-2025,  Priya  Patel ,South,Office Supplies,10251.6,22,Active
+ORD-02024,06-12-2025,Sunita Menon,South,Furniture,56728.93,,ACTIVE
+ORD-02165,09-12-2025,"Saxena, Tara",South,Office Supplies,4742.93,18,Active
+ORD-02621,19-06-2025,  Priya  Patel ,East,Electronics,2289.55,1,Active
+ORD-02311,19-05-2025,"Patil, Smita",South,Electronics,66059.23,15,active
+ORD-02601,26-02-2025,Geeta Pandey,West,Furniture,,1,Active
+ORD-02129,04-09-2025,Deepa Pillai,East,Electronics,158819.84,24,Active
+ORD-02495,20-03-2025,Sneha Gupta,South,Furniture,0.0,6,Cancelled
+ORD-02241,24-08-2025,vikram singh,East,Office Supplies,1084.77,20,Active
+ORD-02362,15-05-2025,Divya Kaur,East,Electronics,25972.72,5,Active
+ORD-02319,25-01-2025,"Mehta, Rohan",North,Office Supplies,0.0,12,Cancelled
+ORD-02466,26-11-2025,vivek chopra,East,Office Supplies,,19,Active
+ORD-02263,18-11-2025,Arjun Reddy,North,Office Supplies,212.31,2,ACTIVE
+ORD-02099,16-05-2025,"Nambiar, Kiran",West,Office Supplies,732.11,2,Active
+ORD-02598,06-10-2025,Sanjay Joshi,North,Office Supplies,3140.93,11,Active
+ORD-02441,08-11-2025,  Riya  Malhotra ,East,Electronics,31004.2,5,Active
+ORD-02579,23-02-2025,Pooja Iyer,South,Furniture,95034.67,19,Active
+ORD-02596,25-02-2025,ajay rastogi,East,Office Supplies,5291.3,18,Pending
+ORD-02203,26-05-2025,  Padma  Subramaniam ,South,Electronics,29311.93,14,Active
+ORD-02004,10-07-2025,Deepa Pillai,West,Electronics,45556.05,23,Active
+ORD-02417,30-12-2025,sanjay joshi,West,Electronics,96174.8,14,Pending
+ORD-02393,15-04-2025,Rohan Mehta,West,Office Supplies,9873.92,22,Active
+ORD-02613,22-06-2025,Nidhi Bhatt,North,Furniture,41266.38,13,Active
+ORD-02452,05-12-2025,"Singh, Vikram",West,Electronics,8946.08,1,Active
+ORD-02147,11-06-2025,Harsh Shah,North,Furniture,81103.69,19,Active
+ORD-02353,25-03-2025,Aakash Bhat,East,Furniture,83634.86,21,Active
+ORD-02020,03-03-2025,Yash Agarwal,East,Office Supplies,9477.14,23,Active
+ORD-02329,10-02-2025,Pooja Iyer,SOUTH,Furniture,72575.19,23,Pending
+ORD-02597,17-10-2025,Tara Saxena,North,Office Supplies,1160.79,4,Active
+ORD-02261,13-08-2025,Rohan Mehta,North,Electronics,38522.69,5,Active
+ORD-02299,12-09-2025,nidhi bhatt,North,Electronics,45406.76,18,Active
+ORD-02503,25-04-2025,Priya Patel,North,Office Supplies,737.49,4,Active
+ORD-02457,21-03-2025,  Kiran  Nambiar ,West,Electronics,58703.46,14,Active
+ORD-02191,21-01-2025,"Joshi, Sanjay",South,Furniture,34060.56,12,Active
+ORD-02433,09-12-2025,DEV MATHUR,South,Electronics,81371.03,13,Pending
+ORD-02641,05-06-2025,SMITA PATIL,West,Furniture,60049.75,25,Active
+ORD-02197,21-02-2025,KAVYA NAIR,North,Electronics,82524.68,17,Active
+ORD-02141,03-04-2025,  Nikhil  Desai ,East,Office Supplies,6518.39,14,Active
+ORD-02083,06-07-2025,Pooja Iyer,West,Furniture,10136.8,6,Active
+ORD-02429,19-11-2025,Nidhi Bhatt,South,Electronics,39311.61,15,Active
+ORD-02608,12-10-2025,Ananya Sharma,East,Furniture,0.0,15,Cancelled
+ORD-02430,17-08-2025,Ajay Rastogi,South,Electronics,8436.92,1,Active
+ORD-02085,08-11-2025,  Meena  Krishnan ,South,Office Supplies,1082.16,13,Active
+ORD-02377,18-05-2025,  Asha  Kulkarni ,North,Office Supplies,-5001.14,23,Returned
+ORD-02618,17-09-2025,Smita Patil,East,Office Supplies,10707.8,24,Active
+ORD-02180,21-01-2025,Rahul Verma,East,Electronics,36943.39,10,Active
+ORD-02100,23-01-2025,Harsh Shah,NORTH,Electronics,4103.69,1,Active
+ORD-02386,01-11-2025,Asha Kulkarni,South,Furniture,,24,Cancelled
+ORD-02075,14-11-2025,Manish Srivastava,North,Office Supplies,3558.6,8,Active
+ORD-02008,15-12-2025,DEV MATHUR,West,Office Supplies,4313.41,10,Active
+ORD-02458,30-01-2025,Ananya Sharma,South,Electronics,7134.03,2,Active
+ORD-02274,20-03-2025,rahul verma,East,Office Supplies,0.0,13,Cancelled
+ORD-02280,16-10-2025,POOJA IYER,South,Furniture,61940.47,15,Pending
+ORD-02155,18-02-2025,"Menon, Sunita",East,Electronics,93791.66,19,Active
+ORD-02431,15-11-2025,Nidhi Bhatt,West,Office Supplies,-870.51,2,Returned
+ORD-02192,20-03-2025,Deepa Pillai,East,Office Supplies,3885.88,14,Active
+ORD-02593,20-04-2025,Ajay Rastogi,West,Office Supplies,1492.18,6,Active
+ORD-02426,20-06-2025,Rohan Mehta,South,Electronics,46848.12,16,Active
+ORD-02589,29-10-2025,Bhavna Dubey,North,Electronics,51710.42,14,Active
+ORD-02051,29-10-2025,"Saxena, Tara",North,Electronics,99079.55,14,Active
+ORD-02039,08-06-2025,Geeta Pandey,South,Electronics,10555.25,6,Active
+ORD-02209,01-04-2025,Sneha Gupta,West,Electronics,-156777.51,22,Returned
+ORD-02006,26-03-2025,Bhavna Dubey,North,Office Supplies,2487.79,5,Pending
+ORD-02076,14-05-2025,Pooja Iyer,South,Electronics,22364.51,8,Active
+ORD-02249,22-10-2025,  Bhavna  Dubey ,North,Electronics,8692.23,5,Active
+ORD-02048,18-04-2025,ARJUN REDDY,South,Electronics,8122.1,3,Pending
+ORD-02303,25-08-2025,Kiran Nambiar,west,Furniture,9179.76,6,Active
+ORD-02071,01-11-2025,PRIYA PATEL,North,Office Supplies,0.0,21,Cancelled
+ORD-02428,17-07-2025,BHAVNA DUBEY,east,Furniture,108372.66,21,Active
+ORD-02634,18-04-2025,Pooja Iyer,North,Furniture,46699.07,20,Active
+ORD-02226,02-02-2025,vikram singh,West,Furniture,106616.13,22,Active
+ORD-02287,19-01-2025,Dev Mathur,West,Electronics,0.0,15,Cancelled
+ORD-02012,28-01-2025,Ajay Rastogi,West,Furniture,135350.25,25,Active
+ORD-02480,19-04-2025,Vikram Singh,West,Office Supplies,226.71,3,Active
+ORD-02151,13-02-2025,"Mathur, Dev",South,Furniture,68393.07,16,Active
+ORD-02449,08-12-2025,  Padma  Subramaniam ,North,Electronics,14428.14,2,Active
+ORD-02116,15-06-2025,Varun Naik,East,Electronics,87146.38,15,Active
+ORD-02282,20-10-2025,  Riya  Malhotra ,West,Office Supplies,1234.49,4,Active
+ORD-02254,05-07-2025,"Pandey, Geeta",East,Furniture,15106.48,9,Active
+ORD-02196,18-10-2025,Pooja Iyer,South,Electronics,156781.09,21,Active
+ORD-02616,24-04-2025,ROHAN MEHTA,East,Electronics,41298.2,13,Active
+ORD-02066,27-01-2025,SARITA BANSAL,North,Office Supplies,1529.76,6,Returned
+ORD-02446,10-06-2025,Deepa Pillai,East,Office Supplies,1402.3,11,Active
+ORD-02459,21-08-2025,Deepa Pillai,South,Electronics,25652.87,15,Active
+ORD-02220,06-09-2025,Bhavna Dubey,West,Electronics,94218.62,23,Active
+ORD-02370,06-01-2025,Sunita Menon,North,Office Supplies,8612.31,17,Active
+ORD-02630,31-07-2025,"Menon, Sunita",West,Furniture,0.0,16,Cancelled
+ORD-02070,02-02-2025,Manish Srivastava,North,Office Supplies,2320.01,11,Pending
+ORD-02094,04-07-2025,deepa pillai,West,Office Supplies,-4821.42,15,Returned
+ORD-02069,09-04-2025,Ajay Rastogi,West,Electronics,160159.29,24,active
+ORD-02022,29-06-2025,  Varun  Naik ,North,Electronics,42152.73,18,Pending
+ORD-02078,26-01-2025,Gaurav Mishra,South,Electronics,52017.64,19,Active
+ORD-02506,09-08-2025,Dev Mathur,South,Office Supplies,166.04,1,Active
+ORD-02492,04-11-2025,MANISH SRIVASTAVA,West,Office Supplies,1153.14,5,Active
+ORD-02237,11-10-2025,Rahul Verma,East,Office Supplies,8829.99,22,Active
+ORD-02478,09-10-2025,Meena Krishnan,North,Office Supplies,2569.8,9,Active
+ORD-02315,05 Dec 2025,arjun reddy,West,Office Supplies,4984.02,22,Active
+ORD-02126,25-02-2025,  Divya  Kaur ,West,Electronics,114210.21,24,Pending
+ORD-02229,24-04-2025,Nikhil Desai,West,Office Supplies,5314.21,15,Active
+ORD-02471,10-12-2025,Sneha Gupta,North,Office Supplies,4148.69,10,Active
+ORD-02043,13-10-2025,Padma Subramaniam,North,Electronics,5975.88,1,Active
+ORD-02005,03-04-2025,Arjun Reddy,East,Office Supplies,590.61,8,Active
+ORD-02378,04-08-2025,  Deepa  Pillai ,North,Electronics,99258.0,13,Active
+ORD-02450,07-01-2025,bhavna dubey,North,Furniture,28273.39,6,Active
+ORD-02518,12-05-2025,Asha Kulkarni,South,Office Supplies,8086.11,20,Active
+ORD-02065,16 Nov 2025,Sunita Menon,South,Furniture,-29785.11,6,Returned
+ORD-02040,28-10-2025,PRIYA PATEL,South,Electronics,3794.04,1,Active
+ORD-02110,11-01-2025,Harsh Shah,West,Furniture,16353.29,10,Returned
+ORD-02256,24-03-2025,Priya Patel,West,Furniture,50926.03,12,Pending
+ORD-02470,10-08-2025,Sunita Menon,North,Office Supplies,3520.73,22,Active
+ORD-02375,13-05-2025,"Mukerjee, Tarun",South,Office Supplies,5347.25,16,Active
+ORD-02206,08 Nov 2025,Lakshmi Venkat,East,Furniture,22369.25,5,Active
+ORD-02647,04-07-2025,Riya Malhotra,West,Electronics,10323.13,5,Active
+ORD-02148,20 Aug 2025,kavya nair,East,Office Supplies,7670.87,25,Active
+ORD-02007,29-06-2025,rohan mehta,East,Furniture,78636.38,19,Active
+ORD-02526,17-01-2025,Padma Subramaniam,West,Office Supplies,1719.5,4,Active
+ORD-02291,17-08-2025,Dev Mathur,South,Electronics,62348.59,8,Active
+ORD-02440,18-01-2025,Neha Tiwari,West,Furniture,-1834.79,1,Returned
+ORD-02476,28-10-2025,"Mehta, Rohan",North,Office Supplies,,11,Active
+ORD-02408,12-09-2025,Lakshmi Venkat,West,Office Supplies,3388.03,7,Active
+ORD-02491,14-08-2025,Sanjay Joshi,East,Office Supplies,2521.4,9,Active
+ORD-02542,24 Aug 2025,Nikhil Desai,South,Furniture,17860.39,5,Active
+ORD-02467,04-12-2025,RAHUL VERMA,North,Furniture,24108.54,17,Active
+ORD-02643,19-01-2025,"Agarwal, Yash",South,Office Supplies,6217.51,20,Active
+ORD-02260,06-09-2025,Deepa Pillai,West,Office Supplies,977.72,8,Active
+ORD-02283,09-10-2025,"Bansal, Sarita",North,Office Supplies,5940.35,14,Active
+ORD-02123,24-02-2025,Padma Subramaniam,South,Electronics,59851.68,18,Pending
+ORD-02079,02-11-2025,Bhavna Dubey,South,Office Supplies,1697.31,12,active
+ORD-02592,27-10-2025,Rahul Verma,West,Office Supplies,5960.85,15,Active
+ORD-02438,27-09-2025,Arjun Reddy,East,Furniture,81537.26,19,Active
+ORD-02321,26-07-2025,Rahul Verma,West,Electronics,0.0,9,Cancelled
+ORD-02614,14-05-2025,"Kumar, Amit",West,Office Supplies,0.0,21,Cancelled
+ORD-02435,21-05-2025,Suresh Rao,West,Office Supplies,914.19,3,Active
+ORD-02152,28-10-2025,Sarita Bansal,North,Office Supplies,0.0,13,Cancelled
+ORD-02376,11-03-2025,  Vivek  Chopra ,West,Furniture,37180.91,25,Active
+ORD-02300,07-03-2025,Vivek Chopra,North,Office Supplies,-11410.55,24,Returned
+ORD-02486,04-12-2025,"Subramaniam, Padma",North,Furniture,27999.05,11,Active
+ORD-02437,18-08-2025,"Iyer, Pooja",North,Office Supplies,231.99,4,Active
+ORD-02540,18-08-2025,Gaurav Mishra,East,Electronics,134862.13,18,Active
+ORD-02164,19-05-2025,Pooja Iyer,East,Furniture,25050.88,10,Active
+ORD-02627,31-01-2025,Sneha Gupta,North,Furniture,16997.79,8,Active
+ORD-02397,11-06-2025,  Divya  Kaur ,South,Office Supplies,-1539.4,4,Returned
+ORD-02439,16-03-2025,  Nikhil  Desai ,South,Office Supplies,698.11,10,Active
+ORD-02326,31-07-2025,Nidhi Bhatt,West,Office Supplies,996.14,10,active
+ORD-02404,26-02-2025,KIRAN NAMBIAR,South,Office Supplies,484.58,1,Active
+ORD-02266,23-01-2025,Sanjay Joshi,North,Electronics,8852.34,2,ACTIVE
+ORD-02573,26-06-2025,vivek chopra,North,Electronics,110714.06,16,Active
+ORD-02528,25-01-2025,Rahul Verma,East,Office Supplies,3138.43,12,Active
+ORD-02425,16-06-2025,Padma Subramaniam,East ,Office Supplies,1430.9,16,Active
+ORD-02544,18-10-2025,Arjun Reddy,East,Furniture,31791.28,9,Active
+ORD-02302,05-05-2025,Smita Patil,East,Furniture,64893.02,17,active
+ORD-02279,31-12-2025,Aakash Bhat,West,Furniture,11677.06,3,Active
+ORD-02144,19-03-2025,MANISH SRIVASTAVA,North,Office Supplies,559.71,14,Active
+ORD-02500,11-08-2025,"Kaur, Divya",South,Electronics,206084.3,25,Active
+ORD-02552,15-11-2025,Dev Mathur,North,Electronics,56849.56,9,Active
+ORD-02200,22-08-2025,Vivek Chopra,North,Electronics,73571.74,20,Pending
+ORD-02042,19-10-2025,  Priya  Patel ,South,Office Supplies,460.96,1,RETURNED
+ORD-02525,04-05-2025,deepa pillai,North,Electronics,18505.62,4,Active
+ORD-02595,02-11-2025,Nikhil Desai,EAST,Electronics,38929.33,6,Active
+ORD-02537,17-10-2025,Padma Subramaniam,South,Office Supplies,1105.11,22,Active
+ORD-02365,04 May 2025,Rahul Verma,West,Office Supplies,2401.14,16,Active
+ORD-02232,28-02-2025,Geeta Pandey,South,Office Supplies,7032.24,24,Active
+ORD-02246,20-10-2025,ANANYA SHARMA,East,Furniture,-16876.83,11,Returned
+ORD-02434,11-11-2025,Padma Subramaniam,East,Office Supplies,6978.69,19,Active
+ORD-02314,21-09-2025,Neha Tiwari,North,Office Supplies,2740.64,5,Active
+ORD-02168,28-04-2025,varun naik,East,Office Supplies,2544.44,7,Returned
+ORD-02460,17-05-2025,"Naik, Varun",West,Office Supplies,1594.1,11,Active
+ORD-02333,18-06-2025,Varun Naik,West,Office Supplies,644.6,9,Active
+ORD-02159,25 Jan 2025,varun naik,North,Electronics,110073.86,17,Pending
+ORD-02223,28-11-2025,Dev Mathur,East,Office Supplies,1537.22,11,RETURNED
+ORD-02264,07-09-2025,Sarita Bansal,South,Office Supplies,3977.62,17,Active
+ORD-02427,30-01-2025,RAJESH CHOUDHURY,North,Furniture,18126.79,4,Returned
+ORD-02030,02-07-2025,Divya Kaur,North,Electronics,94984.42,24,Active
+ORD-02239,01-09-2025,tarun mukerjee,North,Office Supplies,10372.89,23,Returned
+ORD-02251,24-07-2025,Smita Patil,East,Electronics,97984.92,15,Active
+ORD-02163,07-07-2025,Tara Saxena,South,Electronics,47838.26,8,Active
+ORD-02150,22-03-2025,Amit Kumar,South,Furniture,0.0,25,Cancelled
+ORD-02227,29-08-2025,AJAY RASTOGI,South,Electronics,54727.68,11,Active
+ORD-02354,06-10-2025,Bhavna Dubey,East,Office Supplies,430.02,11,Active
+ORD-02456,12-04-2025,Rahul Verma,North,Electronics,21160.89,3,Active
+ORD-02575,17-11-2025,vikram singh,North,Furniture,52292.5,15,Active
+ORD-02095,04-07-2025,"Rao, Suresh",North,Electronics,12770.78,3,Active
+ORD-02441,08-11-2025,  Riya  Malhotra ,East,Electronics,31004.2,5,Active
+ORD-02002,05-02-2025,Suresh Rao,South,Electronics,86390.44,18,Active
+ORD-02222,01-06-2025,Bhavna Dubey,North,Furniture,79459.29,21,Active
+ORD-02086,31-08-2025,Varun Naik,East,Electronics,15846.73,7,Active
+ORD-02389,18-06-2025,NEHA TIWARI,North,Electronics,44024.81,16,Pending
+ORD-02188,28-11-2025,priya patel,South,Electronics,171637.25,24,Active
+ORD-02474,27-02-2025,Deepa Pillai,North,Office Supplies,4883.62,15,Pending
+ORD-02090,08 Mar 2025,"Kaur, Divya",West,Electronics,95074.33,24,Active
+ORD-02585,14-05-2025,Rajesh Choudhury,West,Furniture,30633.23,20,Active
+ORD-02035,02-04-2025,ananya sharma,South,Electronics,7235.42,1,Active
+ORD-02218,21-03-2025,Manish Srivastava,East ,Furniture,69762.03,15,Active
+ORD-02073,24-08-2025,Padma Subramaniam,South,Furniture,31153.57,20,Active
+ORD-02306,10-09-2025,Suresh Rao,East,Office Supplies,6499.08,24,Active
+ORD-02221,16 Feb 2025,  Nidhi  Bhatt ,South,Office Supplies,7619.23,21,Active
+ORD-02214,24-06-2025,Tarun Mukerjee,North,Office Supplies,9883.22,24,Active
+ORD-02576,06-08-2025,sunita menon,North,Electronics,205262.39,24,ACTIVE
+ORD-02396,12-08-2025,Padma Subramaniam,West,Furniture,41563.39,9,Active
+ORD-02395,12-04-2025,divya kaur,West,Electronics,116376.44,17,Active
+ORD-02111,23-09-2025,Sarita Bansal,North,Office Supplies,2939.98,12,Active
+ORD-02368,10-08-2025,YASH AGARWAL,North,Furniture,27762.54,8,Active
+ORD-02413,13-07-2025,Dev Mathur,North,Office Supplies,8155.08,18,Active
+ORD-02013,17-04-2025,  Divya  Kaur ,South,Furniture,9824.23,4,Active
+ORD-02566,19-02-2025,Smita Patil,East,Electronics,119667.16,25,Returned
+ORD-02344,17 Oct 2025,Yash Agarwal,North,Office Supplies,2996.56,8,Active
+ORD-02199,26-10-2025,  Gaurav  Mishra ,North,Office Supplies,528.92,2,Active
+ORD-02235,10-07-2025,Arjun Reddy,East,Furniture,92569.8,17,Active
+ORD-02421,26-07-2025,Sanjay Joshi,West,Electronics,103949.89,24,Active
+ORD-02555,31-07-2025,Rahul Verma,West,Office Supplies,-4345.82,19,Returned
+ORD-02522,18-05-2025,  Kavya  Nair ,South,Office Supplies,3961.08,15,Active
+ORD-02298,06-12-2025,Tara Saxena,West,Office Supplies,1601.42,12,Active
+ORD-02064,30-05-2025,Neha Tiwari,South,Office Supplies,1188.62,17,Active
+ORD-02014,11-11-2025,Riya Malhotra,North,Furniture,48115.48,21,Active
+ORD-02436,27-12-2025,Nikhil Desai,North,Office Supplies,917.22,3,Active
+ORD-02018,10-09-2025,"Singh, Vikram",South,Furniture,5703.32,1,Active
+ORD-02551,04-12-2025,Suresh Rao,West,Electronics,67289.06,14,Active
+ORD-02349,10-11-2025,Deepa Pillai,South,Office Supplies,5574.14,18,Active
+ORD-02208,02-06-2025,"Mukerjee, Tarun",West,Electronics,81244.46,23,Active
+ORD-02091,21-12-2025,vikram singh,South,Office Supplies,777.74,7,Active
+ORD-02308,28-10-2025,  Smita  Patil ,North,Furniture,39886.84,8,Returned
+ORD-02342,14-08-2025,TARA SAXENA,North,Furniture,100454.73,19,Returned
+ORD-02381,16-06-2025,DEEPA PILLAI,West,Office Supplies,3845.56,8,Pending
+ORD-02345,04 May 2025,SNEHA GUPTA,West,Office Supplies,3068.37,8,Active
+ORD-02472,19-05-2025,ASHA KULKARNI,West,Office Supplies,0.0,2,Cancelled
+ORD-02535,16-09-2025,manish srivastava,East,Furniture,17137.75,4,Active
+ORD-02033,12-02-2025,Meena Krishnan,East,Office Supplies,601.5,8,Active
+ORD-02582,04-06-2025,"Patil, Smita",West,Office Supplies,2972.73,21,Active
+ORD-02173,12-10-2025,TARA SAXENA,EAST,Office Supplies,50.14,1,Active
+ORD-02568,07-07-2025,Sarita Bansal,North,Electronics,47562.52,12,Active
+ORD-02569,22-01-2025,Sneha Gupta,East,Electronics,137562.54,20,Active
+ORD-02409,26-06-2025,Vivek Chopra,North,Office Supplies,-3950.81,10,Returned
+ORD-02556,13-09-2025,Rohan Mehta,East,Furniture,30168.1,7,Active
+ORD-02604,10-10-2025,padma subramaniam,West,Electronics,74573.45,12,Active
+ORD-02201,24-07-2025,Neha Tiwari,South,Office Supplies,818.78,16,Active
+ORD-02293,05-04-2025,Neha Tiwari,South,Furniture,58753.41,22,Active
+ORD-02580,09-03-2025,Pooja Iyer,East,Furniture,,14,Active
+ORD-02511,14-04-2025,Tara Saxena,South,Electronics,81603.65,13,Active
+ORD-02611,22-10-2025,"Kumar, Amit",South,Furniture,0.0,16,Cancelled
+ORD-02563,28-11-2025,gaurav mishra,South,Electronics,32846.83,7,active
+ORD-02591,31-03-2025,Pooja Iyer,South,Office Supplies,5010.98,11,Active
+ORD-02650,16-10-2025,Sneha Gupta,North,Office Supplies,2137.05,13,Active
+ORD-02490,09-03-2025,  Geeta  Pandey ,North,Electronics,20194.01,3,Active
+ORD-02588,31-01-2025,Tarun Mukerjee,West,Furniture,12177.14,7,Active
+ORD-02584,23-10-2025,Nidhi Bhatt,North,Office Supplies,1152.0,19,Active
+ORD-02134,04-10-2025,"Shah, Harsh",West,Furniture,35544.33,24,Active
+ORD-02061,27-02-2025,"Srivastava, Manish",South,Electronics,51979.67,10,ACTIVE
+ORD-02027,01-10-2025,Rahul Verma,East,Office Supplies,9063.0,17,Returned
+ORD-02101,08-11-2025,RIYA MALHOTRA,East,Office Supplies,8071.91,21,Active
+ORD-02532,23-06-2025,"Patil, Smita",North,Electronics,-63750.32,16,Returned
+ORD-02521,14-03-2025,  Asha  Kulkarni ,North,Office Supplies,5218.62,25,Active
+ORD-02364,06-12-2025,  Priya  Patel ,North,Electronics,55753.23,8,Active
+ORD-02310,01-09-2025,Neha Tiwari,North,Furniture,47222.03,20,Active
+ORD-02253,05-11-2025,yash agarwal,North,Furniture,32937.72,8,Active
+ORD-02545,06-06-2025,Asha Kulkarni,South,Office Supplies,2094.47,10,Returned
+ORD-02482,16-10-2025,Tarun Mukerjee,North,Electronics,64199.41,25,Active
+ORD-02442,25-04-2025,Rahul Verma,North,Electronics,6963.39,2,Active
+ORD-02477,05-07-2025,Rajesh Choudhury,West,Electronics,22434.95,8,Active
+ORD-02023,19-04-2025,  Vikram  Singh ,East,Electronics,24048.41,7,Active
+ORD-02063,28-11-2025,Nidhi Bhatt,West ,Furniture,20110.79,9,Active
+ORD-02149,08 Jun 2025,Nikhil Desai,South,Furniture,23949.15,,Active
+ORD-02484,13-05-2025,nidhi bhatt,north,Electronics,115596.77,23,Active
+ORD-02603,29-07-2025,tarun mukerjee,South,Office Supplies,6360.22,18,Active
+ORD-02258,12-07-2025,ananya sharma,West,Office Supplies,8833.31,21,Active
+ORD-02053,11-02-2025,Kiran Nambiar,East,Electronics,108015.62,24,Active
+ORD-02243,25-05-2025,Tara Saxena,East,Office Supplies,,8,Active
+ORD-02174,22-02-2025,Arjun Reddy,West,Furniture,15297.03,4,Active
+ORD-02036,07-10-2025,Tarun Mukerjee,South,Office Supplies,6533.94,13,Active
+ORD-02179,21-01-2025,Ananya Sharma,North,Electronics,131088.5,21,Active
+ORD-02121,14-12-2025,Kiran Nambiar,North,Electronics,17863.88,4,Active
+ORD-02276,15-07-2025,Nikhil Desai,South,Electronics,56041.76,18,Active
+ORD-02045,15-07-2025,rohan mehta,South,Electronics,71422.79,22,Active
+ORD-02301,29-03-2025,Suresh Rao,North,Electronics,71566.14,9,Active
+ORD-02077,29-11-2025,Neha Tiwari,South,Office Supplies,5083.14,21,Active
+ORD-02369,09-03-2025,Nikhil Desai,East,Electronics,78889.01,15,Active
+ORD-02213,26-06-2025,Ananya Sharma,South,Office Supplies,778.91,3,Pending
+ORD-02268,22-11-2025,  Geeta  Pandey ,West,Electronics,109897.0,20,Active
+ORD-02312,05-07-2025,Sunita Menon,West,Electronics,-91050.35,12,Returned
+ORD-02445,29-10-2025,Lakshmi Venkat,South,Electronics,78817.38,11,Pending
+ORD-02504,01-10-2025,Riya Malhotra,West,Furniture,0.0,10,Cancelled
+ORD-02496,28-06-2025,tarun mukerjee,East,Office Supplies,0.0,16,CANCELLED
+ORD-02034,27-09-2025,Rahul Verma,East,Office Supplies,1986.93,4,Active
+ORD-02010,23-05-2025,  Amit  Kumar ,North,Office Supplies,4439.93,12,Active
+ORD-02161,15-03-2025,  Deepa  Pillai ,South,Office Supplies,0.0,1,Cancelled
+ORD-02286,14-03-2025,  Lakshmi  Venkat ,North,Furniture,25987.28,11,active
+ORD-02296,20-06-2025,Sanjay Joshi,East,Furniture,39657.96,16,Active
+ORD-02278,22-01-2025,Meena Krishnan,East,Office Supplies,5167.21,10,Active
+ORD-02605,18-11-2025,Sneha Gupta,East,Furniture,14947.08,4,Active
+ORD-02485,12-09-2025,MEENA KRISHNAN,South,Furniture,22419.58,7,Active
+ORD-02497,04-11-2025,  Ananya  Sharma ,North,Furniture,19403.04,5,Active
+ORD-02183,22-07-2025,Neha Tiwari,East,Electronics,37272.05,12,Active
+ORD-02633,09-12-2025,Vikram Singh,North,Furniture,19111.32,13,Active
+ORD-02037,27-06-2025,neha tiwari,North,Office Supplies,-221.94,5,Returned
+ORD-02157,24-11-2025,Nidhi Bhatt,South,Furniture,15308.53,4,Active
+ORD-02003,24-04-2025,lakshmi venkat,East,Electronics,16690.01,5,Active
+ORD-02509,12-11-2025,"Sharma, Ananya",West,Furniture,80387.14,17,Active
+ORD-02498,12-08-2025,  Lakshmi  Venkat ,West,Electronics,-10323.7,4,Returned
+ORD-02309,27-07-2025,  Arjun  Reddy ,West,Office Supplies,3136.89,8,ACTIVE
+ORD-02290,16-02-2025,Tarun Mukerjee,West,Office Supplies,2237.31,14,Active
+ORD-02561,16-08-2025,vikram singh,South,Office Supplies,6318.94,14,Active
+ORD-02415,05-11-2025,KIRAN NAMBIAR,West,Office Supplies,3440.15,20,Active
+ORD-02422,02-09-2025,"Mishra, Gaurav",East,Furniture,92452.62,21,Pending
+ORD-02142,05-04-2025,harsh shah,North,Furniture,15990.76,11,Active
+ORD-02224,13-09-2025,"Pandey, Geeta",South,Office Supplies,3492.73,10,Active
+ORD-02184,12-01-2025,Sarita Bansal,West,Electronics,16282.73,3,Active
+ORD-02624,01-05-2025,sanjay joshi,West,Office Supplies,6650.87,23,Active
+ORD-02512,09-01-2025,Sneha Gupta,West,Furniture,0.0,2,Cancelled
+ORD-02612,18-01-2025,Sanjay Joshi,East,Furniture,20388.03,5,ACTIVE
+ORD-02118,22-02-2025,Sneha Gupta,East,Electronics,52305.87,22,Pending
+ORD-02002,05-02-2025,Suresh Rao,South,Electronics,86390.44,18,Active
+ORD-02114,25-07-2025,Kiran Nambiar,South,Office Supplies,2070.91,24,Active
+ORD-02636,09-01-2025,bhavna dubey,South,Office Supplies,8304.02,24,Active
+ORD-02166,19-02-2025,Pooja Iyer,East,Furniture,62858.98,14,Active
+ORD-02185,13-12-2025,Sarita Bansal,South,Office Supplies,1276.21,5,Active
+ORD-02373,05-09-2025,Varun Naik,South,Electronics,71688.39,16,Active
+ORD-02275,19-08-2025,Deepa Pillai,South,Office Supplies,11125.04,24,Active
+ORD-02001,15-06-2025,Geeta Pandey,East,Office Supplies,4283.23,13,Active
+ORD-02567,07 Jan 2025,Manish Srivastava,EAST,Electronics,28530.61,8,Active
+ORD-02541,08-10-2025,  Arjun  Reddy ,South,Office Supplies,1579.01,24,Active
+ORD-02501,22-03-2025,Tara Saxena,North,Office Supplies,0.0,5,Cancelled
+ORD-02384,13-12-2025,"Rao, Suresh",East,Office Supplies,1287.79,6,Active
+ORD-02406,30-03-2025,Smita Patil,North,Office Supplies,2910.83,25,Active
+ORD-02562,02-09-2025,priya patel,North,Furniture,119548.35,23,Pending
+ORD-02021,13-02-2025,riya malhotra,West,Office Supplies,2881.19,6,Active
+ORD-02177,16-10-2025,ananya sharma,South,Office Supplies,5294.26,11,Active
+ORD-02336,02-08-2025,Vikram Singh,East,Electronics,137175.79,21,Active
+ORD-02380,07-02-2025,Asha Kulkarni,North,Office Supplies,696.83,2,Active
+ORD-02546,07-02-2025,Rahul Verma,South,Office Supplies,85.08,1,Active
+ORD-02172,25-02-2025,Sneha Gupta,south,Office Supplies,0.0,16,Cancelled
+ORD-02520,23-01-2025,Varun Naik,East,Office Supplies,2979.46,13,Active
+ORD-02508,01-06-2025,DEEPA PILLAI,North,Electronics,102180.05,18,Active
+ORD-02153,17-09-2025,  Sarita  Bansal ,East,Furniture,0.0,7,Cancelled
+ORD-02619,30-06-2025,Kavya Nair,East,Office Supplies,0.0,13,Cancelled
+ORD-02414,15-09-2025,Aakash Bhat,South,Office Supplies,12405.07,23,Active
+ORD-02610,21-12-2025,  Sarita  Bansal ,South,Electronics,15156.57,8,Active
+ORD-02623,18-02-2025,Yash Agarwal,South,Furniture,18823.15,11,Active
+ORD-02582,04-06-2025,"Patil, Smita",West,Office Supplies,2972.73,21,Active
+ORD-02642,21-10-2025,Meena Krishnan,North,Electronics,72980.41,19,Active
+ORD-02317,28-10-2025,Aakash Bhat,East,Office Supplies,987.65,17,Active
+ORD-02259,02-06-2025,Geeta Pandey,East,Office Supplies,2358.62,16,Active
+ORD-02475,14-06-2025,Tara Saxena,South,Electronics,46599.54,22,Active
+ORD-02338,30-08-2025,Priya Patel,South,Furniture,16118.27,3,Active
+ORD-02539,27-12-2025,Vikram Singh,North,Office Supplies,8694.4,20,Active
+ORD-02505,28-07-2025,  Deepa  Pillai ,South,Office Supplies,1793.75,14,Active
+ORD-02399,30-09-2025,"Agarwal, Yash",West,Office Supplies,1574.18,14,Active
+ORD-02424,27-05-2025,PADMA SUBRAMANIAM,East,Electronics,6070.39,1,Active
+ORD-02606,04-08-2025,Yash Agarwal,North,Office Supplies,1624.42,9,Active
+ORD-02481,28-03-2025,sunita menon,South,Electronics,0.0,17,Cancelled
+ORD-02423,16-03-2025,nidhi bhatt,South,Office Supplies,10896.12,22,Active
+ORD-02120,05-05-2025,  Suresh  Rao ,South,Office Supplies,5557.31,14,Active
+ORD-02038,21-12-2025,Tara Saxena,East,Electronics,42230.99,15,Active
+ORD-02090,08 Mar 2025,"Kaur, Divya",West,Electronics,95074.33,24,Active
+ORD-02257,15-06-2025,Priya Patel,West,Office Supplies,95.02,1,Active
+ORD-02644,30-03-2025,suresh rao,South,Furniture,59418.59,17,Active
+ORD-02250,14-01-2025,"Kumar, Amit",West,Office Supplies,4761.26,13,Active
